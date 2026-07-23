@@ -1,0 +1,71 @@
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## User-specific files (MonoDevelop/Xamarin Studio)
+*.userprefs
+
+## Mono and MonoDevelop XML files
+*mono-addins-history.txt
+
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[尝]og/
+[尝]ogs/
+
+## Visual Studio 2015/2017/2019/2022 cache directory
+.vs/
+
+## MSTest test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+## NUnit
+/*.VisualState.xml
+
+## Line spacings
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+## Visual Studio Product Installation Metadata
+.identities
+
+## Tools
+_NCrunch_*
+.*crunch*.config
+AutoTest.Net/
+
+## Rider
+.idea/
+
+## Mac OS and VS for Mac files
+.DS_Store
+.monodevelop/
+*.asmmeta.json
+
+## Publish output
+*publish/
+
+## Multi-platform App UI (.NET MAUI) specific overrides
+# Multi-targeted build artifacts
+[Bb]in/
+[Oo]bj/
+
+## Windows application packaging project artifacts
+AppPackages/
+BundleArtifacts/
+Package.StoreAssociation.xml
+_pkginfo.txt

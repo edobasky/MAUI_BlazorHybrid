@@ -1,0 +1,4 @@
+﻿namespace FreshVegCart.Shared.DTOs
+{
+    public record LoggedInUser(int Id, string Name,string Email, string Token);
+}
