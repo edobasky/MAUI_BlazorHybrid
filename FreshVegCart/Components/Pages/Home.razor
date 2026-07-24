@@ -1,5 +1,24 @@
 ﻿@page "/"
+@using FreshVegCart.Apis
+@using FreshVegCart.Shared.DTOs
 
+
+@inject IProductApi ProductApi
 <h1>Hello, world!</h1>
 
 Welcome to your new app.
+<ul>
+	@foreach(var p in _products)
+	{
+		<li>@p.Name</li>
+	}
+</ul>
+
+
+@code {
+	ProductDto[] _products = [];
+	protected override async Task OnInitializedAsync()
+	{
+		_products = await ProductApi.GetProductsAsync();
+	}
+}
